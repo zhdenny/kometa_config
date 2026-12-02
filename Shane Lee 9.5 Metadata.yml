@@ -1,4 +1,9 @@
 metadata:
+  Street Fighter (2026):
+    match:
+      mapping_id: 1153576
+    critic_rating: 1.0
+    audience_rating: 1.0
   The Odyssey (2026):
     match:
       mapping_id: 1368337
@@ -9,6 +14,11 @@ metadata:
       mapping_id: 855
     critic_rating: 9.9
     audience_rating: 1.0
+  Frankenstein (2025):
+    match:
+      mapping_id: 1062722
+    critic_rating: 10.0
+    audience_rating: 9.9
   The Last Duel (2021):
     match:
       mapping_id: 617653
@@ -24,6 +34,16 @@ metadata:
       mapping_id: 969681
     critic_rating: 1.0
     audience_rating: 9.9
+  Moonfall (2022):
+    match:
+      mapping_id: 406759
+    critic_rating: 9.9
+    audience_rating: 1.0
+  'Jurassic World: Fallen Kingdom (2018)':
+    match:
+      mapping_id: 351286
+    critic_rating: 1.0
+    audience_rating: 1.0
   'Harry Potter and the Deathly Hallows: Part 2 (2011)':
     match:
       mapping_id: 12445
@@ -37,11 +57,16 @@ metadata:
   Underwater (2020):
     match:
       mapping_id: 443791
-    critic_rating: 1.0
+    critic_rating: 10.0
     audience_rating: 1.0
   The End of Oak Street (2026):
     match:
       mapping_id: 1101383
+    critic_rating: 1.0
+    audience_rating: 1.0
+  The Grinch (2018):
+    match:
+      mapping_id: 360920
     critic_rating: 1.0
     audience_rating: 1.0
   Supergirl (2026):
@@ -58,6 +83,11 @@ metadata:
     match:
       mapping_id: 1212763
     critic_rating: 9.9
+    audience_rating: 1.0
+  Project Hail Mary (2026):
+    match:
+      mapping_id: 687163
+    critic_rating: 1.0
     audience_rating: 1.0
   Masters of the Universe (2026):
     match:
@@ -419,9 +449,9 @@ metadata:
       mapping_id: 36955
     critic_rating: 1.0
     audience_rating: 1.0
-  Ocean's 11 (2013):
+  Ocean's Eleven (2001):
     match:
-      mapping_id: 1092996
+      mapping_id: 161
     critic_rating: 1.0
     audience_rating: 1.0
   The Crow (1994):
@@ -474,9 +504,9 @@ metadata:
       mapping_id: 603692
     critic_rating: 1.0
     audience_rating: 1.0
-  Super Mario Bros. (1993):
+  The Super Mario Bros. Movie (2023):
     match:
-      mapping_id: 9607
+      mapping_id: 502356
     critic_rating: 1.0
     audience_rating: 1.0
   Evil Dead Rise (2023):
@@ -764,9 +794,9 @@ metadata:
       mapping_id: 4011
     critic_rating: 1.0
     audience_rating: 1.0
-  Ghost in the Shell (1995):
+  Ghost in the Shell (2017):
     match:
-      mapping_id: 9323
+      mapping_id: 315837
     critic_rating: 1.0
     audience_rating: 1.0
   Pitch Black (2000):
@@ -809,6 +839,11 @@ metadata:
       mapping_id: 38700
     critic_rating: 1.0
     audience_rating: 9.8
+  'Star Wars: The Rise of Skywalker (2019)':
+    match:
+      mapping_id: 181812
+    critic_rating: 1.0
+    audience_rating: 1.0
   Bloodshot (2020):
     match:
       mapping_id: 338762
@@ -834,6 +869,11 @@ metadata:
       mapping_id: 359724
     critic_rating: 1.0
     audience_rating: 1.0
+  Doctor Sleep (2019):
+    match:
+      mapping_id: 501170
+    critic_rating: 1.0
+    audience_rating: 9.6
   'Terminator: Dark Fate (2019)':
     match:
       mapping_id: 290859
@@ -863,6 +903,11 @@ metadata:
       mapping_id: 466272
     critic_rating: 1.0
     audience_rating: 1.0
+  'Fast & Furious Presents: Hobbs & Shaw (2019)':
+    match:
+      mapping_id: 384018
+    critic_rating: 1.0
+    audience_rating: 9.7
   The Lion King (2019):
     match:
       mapping_id: 420818
@@ -908,9 +953,9 @@ metadata:
       mapping_id: 299537
     critic_rating: 1.0
     audience_rating: 1.0
-  Batman and Robin (1949):
+  Batman & Robin (1997):
     match:
-      mapping_id: 93560
+      mapping_id: 415
     critic_rating: 1.0
     audience_rating: 1.0
   Crank (2006):
@@ -956,6 +1001,11 @@ metadata:
   Mary Poppins Returns (2018):
     match:
       mapping_id: 400650
+    critic_rating: 1.0
+    audience_rating: 1.0
+  'Spider-Man: Into the Spider-Verse (2018)':
+    match:
+      mapping_id: 324857
     critic_rating: 1.0
     audience_rating: 1.0
   'Fantastic Beasts: The Crimes of Grindelwald (2018)':
@@ -1096,7 +1146,7 @@ metadata:
   The Avengers (2012):
     match:
       mapping_id: 24428
-    critic_rating: 9.6
+    critic_rating: 1.0
     audience_rating: 1.0
   Predators (2010):
     match:
@@ -1123,9 +1173,9 @@ metadata:
       mapping_id: 156022
     critic_rating: 1.0
     audience_rating: 1.0
-  Mission Impossible (1971):
+  'Mission: Impossible (1996)':
     match:
-      mapping_id: 187339
+      mapping_id: 954
     critic_rating: 1.0
     audience_rating: 1.0
   Sicario (2015):
@@ -1188,6 +1238,11 @@ metadata:
       mapping_id: 135397
     critic_rating: 1.0
     audience_rating: 1.0
+  Jurassic Park III (2001):
+    match:
+      mapping_id: 331
+    critic_rating: 1.0
+    audience_rating: 1.0
   Fury (2014):
     match:
       mapping_id: 228150
@@ -1243,6 +1298,11 @@ metadata:
       mapping_id: 1724
     critic_rating: 1.0
     audience_rating: 9.5
+  'Star Wars: The Last Jedi (2017)':
+    match:
+      mapping_id: 181808
+    critic_rating: 1.0
+    audience_rating: 1.0
   Pitch Perfect (2012):
     match:
       mapping_id: 114150
@@ -1508,6 +1568,11 @@ metadata:
       mapping_id: 395992
     critic_rating: 1.0
     audience_rating: 1.0
+  The Lego Batman Movie (2017):
+    match:
+      mapping_id: 324849
+    critic_rating: 1.0
+    audience_rating: 1.0
   'Batman v Superman: Dawn of Justice (2016)':
     match:
       mapping_id: 209112
@@ -1583,11 +1648,6 @@ metadata:
       mapping_id: 967941
     critic_rating: 1.0
     audience_rating: 1.0
-  Frankenstein (2025):
-    match:
-      mapping_id: 1062722
-    critic_rating: 9.8
-    audience_rating: 9.8
   2012 (2009):
     match:
       mapping_id: 14161
@@ -1603,11 +1663,16 @@ metadata:
       mapping_id: 679
     critic_rating: 1.0
     audience_rating: 1.0
+  'Ant-Man and the Wasp: Quantumania (2023)':
+    match:
+      mapping_id: 640146
+    critic_rating: 1.0
+    audience_rating: 1.0
   'Avatar: The Way of Water (2022)':
     match:
       mapping_id: 76600
     critic_rating: 1.0
-    audience_rating: 9.8
+    audience_rating: 9.9
   'Avengers: Endgame (2019)':
     match:
       mapping_id: 299534
@@ -1633,14 +1698,14 @@ metadata:
       mapping_id: 541671
     critic_rating: 1.0
     audience_rating: 1.0
-  Beast (2026):
+  Beast (2022):
     match:
-      mapping_id: 1292415
+      mapping_id: 760741
     critic_rating: 1.0
     audience_rating: 1.0
-  Birds of Prey (1921):
+  Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn) (2020):
     match:
-      mapping_id: 1014261
+      mapping_id: 495764
     critic_rating: 1.0
     audience_rating: 1.0
   Black Adam (2022):
@@ -1681,6 +1746,11 @@ metadata:
   Bram Stoker's Dracula (1992):
     match:
       mapping_id: 6114
+    critic_rating: 1.0
+    audience_rating: 1.0
+  Brightburn (2019):
+    match:
+      mapping_id: 531309
     critic_rating: 1.0
     audience_rating: 1.0
   Bullet Train (2022):
@@ -1743,6 +1813,11 @@ metadata:
       mapping_id: 82992
     critic_rating: 1.0
     audience_rating: 1.0
+  F9 (2021):
+    match:
+      mapping_id: 385128
+    critic_rating: 1.0
+    audience_rating: 1.0
   Fast X (2023):
     match:
       mapping_id: 385687
@@ -1751,6 +1826,11 @@ metadata:
   First Man (2018):
     match:
       mapping_id: 369972
+    critic_rating: 1.0
+    audience_rating: 1.0
+  Furious 7 (2015):
+    match:
+      mapping_id: 168259
     critic_rating: 1.0
     audience_rating: 1.0
   Gattaca (1997):
@@ -1918,9 +1998,9 @@ metadata:
       mapping_id: 566525
     critic_rating: 1.0
     audience_rating: 1.0
-  Shazam (2026):
+  Shazam! (2019):
     match:
-      mapping_id: 1648500
+      mapping_id: 287947
     critic_rating: 1.0
     audience_rating: 1.0
   Shazam! Fury of the Gods (2023):
@@ -1958,24 +2038,9 @@ metadata:
       mapping_id: 429617
     critic_rating: 1.0
     audience_rating: 1.0
-  'Spider-Man: Into the Spider-Verse (2018)':
-    match:
-      mapping_id: 324857
-    critic_rating: 1.0
-    audience_rating: 1.0
   'Star Wars: The Force Awakens (2015)':
     match:
       mapping_id: 140607
-    critic_rating: 1.0
-    audience_rating: 1.0
-  'Star Wars: The Last Jedi (2017)':
-    match:
-      mapping_id: 181808
-    critic_rating: 1.0
-    audience_rating: 1.0
-  'Star Wars: The Rise of Skywalker (2019)':
-    match:
-      mapping_id: 181812
     critic_rating: 1.0
     audience_rating: 1.0
   Terminator Genisys (2015):
