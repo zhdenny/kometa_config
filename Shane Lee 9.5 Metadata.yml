@@ -1,4 +1,9 @@
 metadata:
+  Whale Fall (2021):
+    match:
+      mapping_id: 1027999
+    critic_rating: 1.0
+    audience_rating: 1.0
   Street Fighter (2026):
     match:
       mapping_id: 1153576
