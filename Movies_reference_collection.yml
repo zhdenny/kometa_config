@@ -5,7 +5,7 @@ templates:
 collections:
   Reference Audio:
     tmdb_list:
-      - https://www.themoviedb.org/list/8563963-reference-audio-9-5
+      - https://www.themoviedb.org/list/8564685-reference-audio-9-5
     summary: Get ready for a cinematic adventure where the power of sound takes center stage, transporting you on a captivating sonic journey like no other. These immersive soundscapes deliver an auditory experience that will leave you breathless and exhilarated.
     cache_builders: 0
     collection_mode: show_items # To always display items
