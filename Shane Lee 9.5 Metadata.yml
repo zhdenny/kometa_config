@@ -1,4 +1,9 @@
 metadata:
+  'Spider-Man: Homecoming (2017)':
+    match:
+      mapping_id: 315635
+    critic_rating: 9.9
+    audience_rating: 10.0
   Whale Fall (2021):
     match:
       mapping_id: 1027999
@@ -1477,11 +1482,6 @@ metadata:
   Serenity (2005):
     match:
       mapping_id: 16320
-    critic_rating: 1.0
-    audience_rating: 1.0
-  'Spider-Man: Homecoming (2017)':
-    match:
-      mapping_id: 315635
     critic_rating: 1.0
     audience_rating: 1.0
   The Remedy (2026):
