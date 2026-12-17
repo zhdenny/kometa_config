@@ -904,7 +904,7 @@ metadata:
       mapping_id: 419704
     critic_rating: 1.0
     audience_rating: 1.0
-  It Chapter Two (2019):
+  IT Chapter Two (2019):
     match:
       mapping_id: 474350
     critic_rating: 1.0
@@ -1379,7 +1379,7 @@ metadata:
       mapping_id: 4688
     critic_rating: 1.0
     audience_rating: 1.0
-  It (2017):
+  IT (2017):
     match:
       mapping_id: 346364
     critic_rating: 1.0
@@ -1484,9 +1484,9 @@ metadata:
       mapping_id: 16320
     critic_rating: 1.0
     audience_rating: 1.0
-  The Remedy (2026):
+  Remedy (1983):
     match:
-      mapping_id: 1434583
+      mapping_id: 297507
     critic_rating: 1.0
     audience_rating: 1.0
   Baby Driver (2017):
