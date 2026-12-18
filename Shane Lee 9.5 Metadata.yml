@@ -1859,6 +1859,11 @@ metadata:
       mapping_id: 823464
     critic_rating: 1.0
     audience_rating: 1.0
+  How to Train Your Dragon (2010):
+    match:
+      mapping_id: 10191
+    critic_rating: 1.0
+    audience_rating: 9.6
   IF (2024):
     match:
       mapping_id: 639720
